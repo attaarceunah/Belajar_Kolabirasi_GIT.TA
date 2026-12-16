@@ -1,2 +1,2 @@
 ini konflik
-jadi ini file sebelum di ubah ya
+jadi ini file sesudah di ubah di main ya
