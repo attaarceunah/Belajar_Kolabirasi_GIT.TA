@@ -1,2 +1,0 @@
-Belajar Git Source Control
-perubahan dari branch main.
